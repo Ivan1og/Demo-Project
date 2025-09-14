@@ -1,0 +1,11 @@
+let name = "Ineza Mellissa";
+let email = "inezameiln@gmail.com";
+console.log(name.length);
+console.log(email.length);
+console.log(name.toUpperCase());
+console.log(name.toLowerCase());
+console.log(email.toUpperCase());
+console.log(email.toLowerCase());
+console.log(name.indexOf("e"));
+console.log(name.slice(0, 4));
+console.log(name.replace("Ineza", "Nziza"));
